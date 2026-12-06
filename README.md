@@ -35,6 +35,7 @@ There's one (1) configuration variable `POWERLEVEL9K_JJ_STATUS_COMMAND`.
 The default command is a slightly modified version of jj's
 `template-aliases.builtin_log_oneline` with some boilerplate command line
 arguments.
-It works out-of-the-box without additional jj configuration.
+It works out-of-the-box with jj 0.37.0 or newer, without additional jj
+configuration.
 If customized, it is probably a good idea to put the template and a command
 alias into the jj config.
